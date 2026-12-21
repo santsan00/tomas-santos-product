@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — mirror of the Figma "Website" file.
+ * Keep names in sync with the Figma variables of the same name
+ * (collection "Tokens": color/*, text/*, radius/*, space/*).
+ * Change a value here OR in Figma, and the other side gets updated in the next sync.
+ */
+
+/* Drop the licensed PP Agrandir files into /public/fonts to use the real face. */
+@font-face {
+  font-family: "PP Agrandir";
+  src: url("/fonts/PPAgrandir-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  /* color */
+  --color-bg: #000000;
+  --color-fg: #ffffff;
+  --color-fg-muted: #ffffffbf; /* white 75% */
+  --color-fg-subtle: #ffffff80; /* white 50% */
+  --color-fill-strong: #ffffff40; /* white 25% — buttons */
+  --color-fill: #ffffff1a; /* white 10% — cards, icon tiles */
+  --color-dock: #00000040; /* black 25% — menu dock */
+  --color-placeholder: #2a2a2a;
+
+  /* type */
+  --font-sans: "PP Agrandir", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 24px;
+  --text-lg--line-height: 32px;
+  --text-xl: 32px;
+  --text-xl--line-height: 48px;
+  --tracking-tight: -0.28px;
+
+  /* radius */
+  --radius-sm: 16px;
+  --radius-md: 28px;
+  --radius-lg: 32px;
+
+  /* layout */
+  --spacing-gutter: 24px;
+  --spacing-section: 80px;
+}
+
+html {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  letter-spacing: var(--tracking-tight);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-fg);
+  color: var(--color-bg);
+}
